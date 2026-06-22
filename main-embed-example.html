@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Consult - Chatbot Embed Example</title>
+    <link rel="stylesheet" href="/chatbot/chatbot.css" />
+  </head>
+  <body>
+    <!-- Existing premium website HTML here -->
+
+    <script src="/chatbot/chatbot-config.js"></script>
+    <script src="/chatbot/chatbot-i18n.js"></script>
+    <script src="/chatbot/mock-api.js"></script>
+    <script src="/chatbot/chatbot.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        if (window.GlobalConsultChatbot) {
+          window.GlobalConsultChatbot.init();
+        }
+      });
+    </script>
+  </body>
+</html>
